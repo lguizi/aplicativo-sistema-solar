@@ -1,0 +1,24 @@
+{
+  "expo": {
+    "name": "Sistema Solar",
+    "slug": "sistema-solar-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#081120"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#081120"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
